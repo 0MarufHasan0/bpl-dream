@@ -1,0 +1,82 @@
+[
+  {
+    "playerName": "Virat Kohli",
+    "playerCountry": "India",
+    "playerType": "Batsman",
+    "rating": 9.5,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm medium",
+    "price": 15000,
+    "playerImg": "https://i.ibb.co.com/Dfhg32nv/20250602-003856.png"
+  },
+  {
+    "playerName": "Joe Root",
+    "playerCountry": "England",
+    "playerType": "Batsman",
+    "rating": 9.2,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm off break",
+    "price": 14000,
+    "playerImg": "https://i.ibb.co.com/7dVVP7Lv/Whats-App-Image-2026-03-27-at-9-19-27-PM.jpg"
+  },
+  {
+    "playerName": "Kane Williamson",
+    "playerCountry": "New Zealand",
+    "playerType": "Batsman",
+    "rating": 9.3,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm off break",
+    "price": 145000,
+    "playerImg": "https://i.ibb.co.com/jZgtxBy0/Whats-App-Image-2026-03-27-at-9-20-20-PM.jpg"
+  },
+  {
+    "playerName": "Babar Azam",
+    "playerCountry": "Pakistan",
+    "playerType": "Batsman",
+    "rating": 9.4,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm off break",
+    "price": 14800,
+    "playerImg": "https://i.ibb.co.com/GfqNJQjX/Whats-App-Image-2026-03-27-at-9-20-53-PM.jpghttps://example.com/images/babar-azam.jpg"
+  },
+  {
+    "playerName": "Ben Stokes",
+    "playerCountry": "England",
+    "playerType": "All-rounder",
+    "rating": 9.0,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Right-arm fast-medium",
+    "price": 15500,
+    "playerImg": "https://i.ibb.co.com/67VgbCNQ/Whats-App-Image-2026-03-27-at-9-21-31-PM.jpg"
+  },
+  {
+    "playerName": "Shakib Al Hasan",
+    "playerCountry": "Bangladesh",
+    "playerType": "All-rounder",
+    "rating": 9.1,
+    "battingStyle": "Left-hand bat",
+    "bowlingStyle": "Slow left-arm orthodox",
+    "price": 13000,
+    "playerImg": "https://i.ibb.co.com/4nWnXH21/Whats-App-Image-2026-03-27-at-9-23-00-PM-1.jpg"
+  },
+  {
+    "playerName": "Pat Cummins",
+    "playerCountry": "Australia",
+    "playerType": "Bowler",
+    "rating": 8.9,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm fast",
+    "price": 142000,
+    "playerImg": "https://i.ibb.co.com/gMq0wKPn/Whats-App-Image-2026-03-27-at-9-23-36-PM.jpg"
+  },
+  {
+    "playerName": "Jasprit Bumrah",
+    "playerCountry": "India",
+    "playerType": "Bowler",
+    "rating": 9.2,
+    "battingStyle": "Right-hand bat",
+    "bowlingStyle": "Right-arm fast",
+    "price": 15000,
+    "playerImg": "https://i.ibb.co.com/KxVFNfRk/Whats-App-Image-2026-03-27-at-9-24-20-PM.jpg"
+  }
+]

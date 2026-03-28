@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+#banner {
+    background-image: url("./assets/bg-shadow.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
